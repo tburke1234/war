@@ -58,7 +58,7 @@ button:hover{background:#ffb070}button:focus-visible{background:#fff}
 #let{position:fixed;right:clamp(16px,7vw,110px);top:50%;width:min(360px,84vw);padding:30px 30px 24px;background:#e9dfc6 radial-gradient(ellipse at 70% 20%,#f3ebd6,#dccfae 90%);color:#2b2219;box-shadow:0 18px 50px #000a;transform:translateY(-46%) rotate(1.4deg);opacity:0;transition:.3s;pointer-events:none}#let.v{opacity:1;transform:translateY(-50%) rotate(1.4deg)}#let p{margin:0}#ln{font:600 27px/1.1 "Cormorant Garamond",Georgia,serif}#ld{font-size:16px;opacity:.75;margin-bottom:18px!important}#lt{font:400 27px/1.25 "Caveat",cursive}#lf{font-size:15px;opacity:.65;margin-top:18px!important}
 #led{position:fixed;inset:0;background:#0f0d0aee;padding:clamp(20px,6vw,70px);opacity:0;pointer-events:none;transition:opacity .18s;overflow:hidden}#led.v{opacity:1}#led h2{font:400 clamp(26px,4vw,44px)/1 "Cormorant Garamond",Georgia,serif;margin:0 0 22px}.cols{display:grid;grid-template-columns:2.1fr 1.1fr 1fr;gap:30px}#led h3{font-size:18px;margin:0 0 8px;color:var(--ice)}#la{columns:2 150px}#led p{margin:0 0 4px;font-size:14px;line-height:1.3;break-inside:avoid;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#led span{opacity:.6;margin-left:8px;font-weight:500}#led .e{opacity:.5}
 #ttl.nm{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,8vw,84px)}
-#kc{font:400 64px/.9 "Saira Stencil One",Impact,sans-serif;transform-origin:100% 0}#kl{font-size:18px}#tm{font-size:17px;color:#a9d2f5;margin-top:6px}#nx{font-size:17px;opacity:.8;margin-top:2px}#hid{position:absolute;left:0;right:0;bottom:12%;text-align:center;font-size:20px;color:#b9d79a;opacity:0;transition:opacity .4s}#fl{position:fixed;inset:0;background:#fff6e6;opacity:0;pointer-events:none}#tz{left:30px;bottom:250px}#tc{left:104px;bottom:250px}
+#kc{font:400 64px/.9 "Saira Stencil One",Impact,sans-serif;transform-origin:100% 0}#kl{font-size:18px}#tm{font-size:17px;color:#a9d2f5;margin-top:6px}#nx{font-size:17px;opacity:.8;margin-top:2px}.live{font-size:17px;color:#cfe8b4;margin:6px 0}.live i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#7bd34a;margin-right:7px}#menu .live{margin:0 0 14px}#hid{position:absolute;left:0;right:0;bottom:12%;text-align:center;font-size:20px;color:#b9d79a;opacity:0;transition:opacity .4s}#fl{position:fixed;inset:0;background:#fff6e6;opacity:0;pointer-events:none}#tz{left:30px;bottom:250px}#tc{left:104px;bottom:250px}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Cormorant+Garamond:wght@500;600&family=Barlow+Condensed:wght@500;600;700&family=Saira+Stencil+One&display=swap">
 </head><body>
@@ -67,14 +67,14 @@ button:hover{background:#ffb070}button:focus-visible{background:#fff}
  <div id="x"><i></i><i></i><i></i><i></i></div>
  <svg id="hm" viewBox="0 0 30 30"><path d="M2 2l8 8M28 2l-8 8M2 28l8-8M28 28l-8-8"/></svg>
  <div id="dir"></div><div id="gw"><b>Grenade</b></div>
- <div class="tr"><div id="kc">0</div><div id="kl">kills</div><div id="tm"></div><div id="nx"></div></div><div id="hid">Hidden</div><div id="card"><div id="ct"></div><div id="cs"></div></div><div id="ask"></div><i id="askb"></i>
+ <div class="tr"><div id="kc">0</div><div id="kl">kills</div><div id="tm"></div><div id="nx"></div><div class="live"><i></i><span></span></div></div><div id="hid">Hidden</div><div id="card"><div id="ct"></div><div id="cs"></div></div><div id="ask"></div><i id="askb"></i>
  <div id="msg"></div><div id="pop"></div>
  <div class="bl" id="hb"><span id="hpn">100</span><div class="bar"><b id="hpb"></b></div><div id="ds"><div class="bar"><b></b></div><div class="bar"><b></b></div></div></div>
  <div class="br" id="ab"><div id="am"></div><div id="wn"></div><div id="nd"></div></div>
 </div>
 <div id="touch"><div id="stick"><span id="nub"></span></div><div id="tf">Fire</div><div id="ta">Aim</div><div id="tr">Reload</div><div id="tj">Jump</div><div id="tg">Nade</div><div id="tw">Swap</div><div id="ts">Slide</div><div id="tu">Use</div><div id="tz">Crawl</div><div id="tc">Crouch</div></div>
 <div id="let"><p id="ln"></p><p id="ld"></p><p id="lt"></p><p id="lf"></p></div><div id="led"><h2 id="lh"></h2><div class="cols"><section><h3>Killed by you</h3><div id="la"></div></section><section><h3>Going home</h3><div id="lb"></div></section><section><h3>You</h3><div id="lc"></div></section></div></div><div id="menu"><h1 id="ttl">Dustbreaker</h1><p id="sub">Normandy, 1944. Two hundred men are dug in out there, and you are one of them. All you have is a pistol. Earn the rest.</p>
-<button id="go">Loading</button>
+<div class="live"><i></i><span></span></div><button id="go">Loading</button>
 <div id="keys"><span><b>WASD</b> move</span><span><b>Shift</b> sprint</span><span><b>Hold C</b> crouch</span><span><b>Z</b> crawl</span><span><b>E</b> slide</span><span><b>Space</b> jump, climb</span><span><b>Left click</b> fire</span><span><b>Right click</b> sights</span><span><b>R</b> reload</span><span><b>1 to 5 / wheel</b> swap gun</span><span><b>Hold G</b> aim grenade, let go to throw</span><span><b>Hold F</b> save a wounded man</span><span><b>F</b> get in a tank, pick up a gun, search</span><span><b>Tab</b> the names</span></div></div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script type="module">
@@ -844,4 +844,20 @@ function loop(n){requestAnimationFrame(loop);const raw=(n-lt)/1000;lt=n;const dt
  if(st!='pause')fx(dt,t);const h=$('hurt');if(+h.style.opacity>0)h.style.opacity=Math.max(st=='play'&&P.hp<35?.35:0,h.style.opacity-dt*1.6);
  sky.position.copy(cam.position);shadowAt(cam.position.clone().addScaledVector(cam.getWorldDirection(k1).setY(0).normalize(),SH*.62));cp.render(dt)}
 requestAnimationFrame(loop);
+
+// ================= how many people are here right now =================
+// The site has no server of its own, so every open page says "still here" with a throwaway random id through
+// public MQTT relays and counts the ids it hears. Two relays, so one being down does not matter.
+{const T0='dustbreaker/tburke1234/war/v1',ID=[...crypto.getRandomValues(new Uint8Array(9))].map(b=>b.toString(36).padStart(2,'0')).join('').slice(0,16),seen=new Map(),LIFE=26000,EVERY=9000,te=new TextEncoder(),td=new TextDecoder();
+const RELAYS=window.LIVE_RELAYS||(location.hostname.endsWith('.github.io')?['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt']:[]),L=RELAYS.map(url=>({url,ws:null,ok:0,wait:2000}));
+const str=s=>{const b=te.encode(s);return[b.length>>8,b.length&255,...b]},pkt=(h,b)=>{const l=[];let n=b.length;do{let d=n%128;n=n>>7;if(n)d|=128;l.push(d)}while(n);return new Uint8Array([h,...l,...b])};
+const say=(r,on)=>{if(r.ok&&r.ws.readyState==1)r.ws.send(pkt(0x30,[...str(T0),...te.encode((on?'+':'-')+ID)]))};
+const draw=()=>{const t=Date.now();for(const[k,v]of seen)if(t-v>LIFE)seen.delete(k);const up=L.some(r=>r.ok),n=seen.size+1,s=up?(n==1?'Just you online':n+' people online'):'';for(const e of document.querySelectorAll('.live')){if(e.lastChild.textContent!=s)e.lastChild.textContent=s;e.style.display=s?'':'none'}};
+const read=(r,d0)=>{const p=r.buf||[],d=new Uint8Array(p.length+d0.length);d.set(p);d.set(d0,p.length);r.buf=null;let i=0;const keep=j=>{r.buf=d.slice(j);if(r.buf.length>65536)r.buf=null};while(i<d.length){const i0=i,h=d[i++];let n=0,m=1,b;do{b=d[i++];if(b===undefined)return keep(i0);n+=(b&127)*m;m*=128}while(b&128&&m<3e6);const e=i+n;if(e>d.length)return keep(i0);const k=h>>4;
+ if(k==2&&d[i+1]==0){r.ok=1;r.wait=2000;r.ws.send(pkt(0x82,[0,1,...str(T0),0]));say(r,1);draw()}
+ else if(k==3){const q=i+2+(d[i]<<8|d[i+1]),m=td.decode(d.subarray(q,Math.min(e,q+40)));if(/^[+-][a-z0-9]{16}$/.test(m)&&m.slice(1)!=ID){const id=m.slice(1);if(m[0]=='-')seen.delete(id);else{const nu=!seen.has(id);if(!nu||seen.size<999)seen.set(id,Date.now());if(nu)setTimeout(()=>document.hidden||say(r,1),R(1500,200))}draw()}}i=e}};
+const link=r=>{if(r.ws||document.hidden)return;let w;try{w=r.ws=new WebSocket(r.url,'mqtt')}catch(e){return}w.binaryType='arraybuffer';r.buf=null;const end=()=>{if(r.ws!=w)return;r.ws=null;r.ok=0;draw();setTimeout(()=>link(r),r.wait);r.wait=Math.min(60000,r.wait*2)};
+ w.onopen=()=>w.send(pkt(0x10,[...str('MQTT'),4,6,0,30,...str('db'+ID),...str(T0),...str('-'+ID)]));w.onmessage=e=>r.ws==w&&e.data instanceof ArrayBuffer&&read(r,new Uint8Array(e.data));w.onclose=end;w.onerror=()=>w.close();setTimeout(()=>{if(r.ws==w&&!r.ok)w.close()},9000)};
+const quit=()=>{for(const r of L){say(r,0);const w=r.ws;r.ws=null;r.ok=0;if(w&&w.readyState==1){w.send(new Uint8Array([0xe0,0]));w.close()}}seen.clear();draw()};
+if(L.length){L.forEach(link);setInterval(()=>{if(!document.hidden)for(const r of L)r.ws?say(r,1):link(r);draw()},EVERY);setInterval(draw,2000);addEventListener('pagehide',quit);document.addEventListener('visibilitychange',()=>document.hidden?quit():L.forEach(link))}draw()}
 </script></body></html>
